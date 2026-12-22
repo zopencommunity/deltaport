@@ -4,7 +4,7 @@
 # to EBCDIC); the file is untagged and matched as raw bytes.
 DELTA="$1"
 [ -x "$DELTA" ] || { echo "SMOKE_TOTAL=1 FAIL (binary missing)"; exit 1; }
-export LIBPATH="${ZOSLIB_HOME:-/home/haritha/zopen_23may/zopen/usr/local/zopen/zoslib/zoslib-v4.0.5.20260618_120743.zos/lib}:${LIBPATH}"
+export LIBPATH="${ZOSLIB_HOME}:${LIBPATH}"
 "$DELTA" --version > /dev/null 2>&1 || { echo "SMOKE_TOTAL=1 FAIL (--version non-zero)"; exit 1; }
 TMP=$(mktemp /tmp/delta_smoke.XXXXXX) || { echo "SMOKE_TOTAL=1 FAIL (mktemp)"; exit 1; }
 # pre-tag as binary so zoslib's CLIB override does not ASCII->EBCDIC convert
