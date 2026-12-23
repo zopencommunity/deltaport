@@ -193,7 +193,7 @@ SHIMEOF
   LIBONIG_A="${LIBONIG_A:-${ZOPEN_ONIGURUMA_HOME}/lib/libonig.a}"
   [ -f "${LIBONIG_A}" ] || { printError "native libonig.a not found at ${LIBONIG_A}"; return 4; }
   "${ZOS_CLANGXX}" -mzos-target=zosv2r5 -march=z13 -fzos-le-char-mode=ascii \
-    -o delta objflat/*.o rust_alloc_shims.o "${LIBGIT2_A}" "${LIBONIG_A}" \ \
+    -o delta objflat/*.o rust_alloc_shims.o "${LIBGIT2_A}" "${LIBONIG_A}" \
     -L"${ZOSLIB_HOME}/lib" -lzoslib \
     "${ZOPEN_LOP_SUPPORT_DIR}/zos_shims.o" \
     "${ZOPEN_LOP_SUPPORT_DIR}/user_shims.o" || {
