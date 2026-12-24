@@ -39,17 +39,17 @@ index 6dc1723..e21b953 100644
 +lto = false
 +
 +[patch.crates-io]
-+libc = { path = "/home/Harithamma-D/rust_overlays/libc-zos" }
-+tempfile = { path = "/home/Harithamma-D/rust_overlays/tempfile-zos" }
-+time = { path = "/home/Harithamma-D/rust_overlays/time-zos" }
-+time-macros = { path = "/home/Harithamma-D/rust_overlays/time-macros-zos" }
-+plist = { path = "/home/Harithamma-D/rust_overlays/plist-zos" }
-+git2 = { path = "/home/Harithamma-D/rust_overlays/git2-zos" }
-+encoding_rs = { path = "/home/Harithamma-D/rust_overlays/encoding-rs-zos" }
-+minus = { path = "/home/Harithamma-D/rust_overlays/minus-zos" }
-+terminal_size = { path = "/home/Harithamma-D/rust_overlays/terminal-size-zos" }
-+terminal-colorsaurus = { path = "/home/Harithamma-D/rust_overlays/terminal-colorsaurus-zos" }
-+ctrlc = { path = "/home/Harithamma-D/rust_overlays/ctrlc-zos" }
++libc = { path = "@RUST_OVERLAYS@/libc-zos" }
++tempfile = { path = "@RUST_OVERLAYS@/tempfile-zos" }
++time = { path = "@RUST_OVERLAYS@/time-zos" }
++time-macros = { path = "@RUST_OVERLAYS@/time-macros-zos" }
++plist = { path = "@RUST_OVERLAYS@/plist-zos" }
++git2 = { path = "@RUST_OVERLAYS@/git2-zos" }
++encoding_rs = { path = "@RUST_OVERLAYS@/encoding-rs-zos" }
++minus = { path = "@RUST_OVERLAYS@/minus-zos" }
++terminal_size = { path = "@RUST_OVERLAYS@/terminal-size-zos" }
++terminal-colorsaurus = { path = "@RUST_OVERLAYS@/terminal-colorsaurus-zos" }
++ctrlc = { path = "@RUST_OVERLAYS@/ctrlc-zos" }
 diff --git a/src/main.rs b/src/main.rs
 index 6f0b34d..cee178b 100644
 --- a/src/main.rs
