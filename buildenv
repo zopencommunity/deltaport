@@ -1,5 +1,5 @@
 # bump: delta-version /DELTA_VERSION="(.*)"/ https://github.com/dandavison/delta.git|semver:*
-DELTA_VERSION="0.25.0"
+DELTA_VERSION="0.26.3"
 
 ###
 ### Build control file for the delta port
